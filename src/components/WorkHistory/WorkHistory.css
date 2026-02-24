@@ -1,0 +1,130 @@
+.work-history__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.work-history__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.work-history__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #e6edf3;
+  letter-spacing: -0.01em;
+}
+
+.work-history__timeline {
+  position: relative;
+}
+
+.work-history__item {
+  display: flex;
+  gap: 20px;
+}
+
+.work-history__dot-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  padding-top: 7px;
+}
+
+.work-history__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #3d444d;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.work-history__dot--active {
+  background-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+.work-history__line {
+  width: 1px;
+  flex: 1;
+  background-color: #1c2333;
+  min-height: 20px;
+}
+
+.work-history__content {
+  padding-bottom: 36px;
+  flex: 1;
+  min-width: 0;
+}
+
+.work-history__top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.work-history__role {
+  font-size: 17px;
+  font-weight: 700;
+  color: #e6edf3;
+}
+
+.work-history__period {
+  font-size: 12px;
+  font-weight: 600;
+  color: #8b949e;
+  background-color: #161b22;
+  border: 1px solid #1c2333;
+  padding: 4px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.work-history__period--active {
+  color: #3b82f6;
+  background-color: rgba(59, 130, 246, 0.08);
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.work-history__company {
+  font-size: 13px;
+  color: #8b949e;
+  margin-bottom: 14px;
+}
+
+.work-history__desc {
+  font-size: 14px;
+  color: #8b949e;
+  line-height: 1.65;
+  margin-bottom: 12px;
+}
+
+.work-history__achievements {
+  list-style: disc;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.work-history__achievements li {
+  font-size: 13px;
+  color: #8b949e;
+  line-height: 1.55;
+}
+
+@media (max-width: 600px) {
+  .work-history__top-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

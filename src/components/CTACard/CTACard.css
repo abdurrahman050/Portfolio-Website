@@ -1,0 +1,37 @@
+.cta-card {
+  background: linear-gradient(135deg, #1a6ddb 0%, #2584e8 50%, #22a5e8 100%);
+  border-radius: 14px;
+  padding: 32px 28px;
+  margin-top: 32px;
+}
+
+.cta-card__title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+
+.cta-card__desc {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.cta-card__btn {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3b82f6;
+  background-color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.cta-card__btn:hover {
+  background-color: #f0f4ff;
+}

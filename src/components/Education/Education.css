@@ -1,0 +1,66 @@
+.education__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 32px;
+  margin-bottom: 24px;
+}
+
+.education__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.education__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #e6edf3;
+  letter-spacing: -0.01em;
+}
+
+.education__card {
+  background-color: #0d1117;
+  border: 1px solid #1c2333;
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+
+.education__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.education__degree {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e6edf3;
+  margin-bottom: 4px;
+}
+
+.education__university {
+  font-size: 13px;
+  color: #8b949e;
+  margin-bottom: 6px;
+}
+
+.education__honors {
+  font-size: 13px;
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.education__year {
+  font-size: 13px;
+  color: #8b949e;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .education__card-top {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,42 @@
+.exp-page {
+  min-height: 100vh;
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.exp-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.exp-page__body {
+  padding: 56px 0 40px;
+}
+
+.exp-page__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.exp-page__left {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.exp-page__right {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+@media (max-width: 900px) {
+  .exp-page__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}

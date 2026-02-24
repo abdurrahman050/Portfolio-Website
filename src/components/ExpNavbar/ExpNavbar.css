@@ -1,0 +1,125 @@
+.exp-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(13, 17, 23, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #1c2333;
+}
+
+.exp-navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.exp-navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.exp-navbar__logo-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.exp-navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.exp-navbar__link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #8b949e;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.exp-navbar__link:hover {
+  color: #e6edf3;
+}
+
+.exp-navbar__link--active {
+  color: #3b82f6;
+}
+
+.exp-navbar__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2563eb;
+  padding: 8px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.exp-navbar__cta:hover {
+  background-color: #1d4ed8;
+}
+
+.exp-navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.exp-navbar__hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #e6edf3;
+  transition: all 0.3s;
+}
+
+.exp-navbar__hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.exp-navbar__hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.exp-navbar__hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+@media (max-width: 768px) {
+  .exp-navbar__hamburger {
+    display: flex;
+  }
+
+  .exp-navbar__menu {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #0d1117;
+    border-bottom: 1px solid #1c2333;
+    flex-direction: column;
+    padding: 24px;
+    gap: 18px;
+    transform: translateY(-110%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+  }
+
+  .exp-navbar__menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+}
